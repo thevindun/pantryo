@@ -1,1 +1,9 @@
-.env
+.env 
+
+# A Folder created for personal experiments and testing them
+learning_experiences
+
+
+data_model.md
+initial_PRD.md
+/docs/assets
